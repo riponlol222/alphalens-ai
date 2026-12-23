@@ -248,7 +248,7 @@ export default function HomePage() {
             </h2>
           </div>
           <Link href="/achievements" className="text-[13.5px] font-medium editorial-link text-ink whitespace-nowrap">
-            View 5 / 16 verified milestones →
+            View {VERIFIED_MILESTONE_COUNT} / {MILESTONES.length} verified milestones →
           </Link>
         </div>
 

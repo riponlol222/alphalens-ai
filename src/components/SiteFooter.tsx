@@ -49,6 +49,19 @@ export function SiteFooter() {
                 <dt className="inline">Domain: </dt>
                 <dd className="inline text-ink-secondary">{SITE_META.domain}</dd>
               </div>
+              <div>
+                <dt className="inline">GitHub: </dt>
+                <dd className="inline">
+                  <a
+                    href={SITE_META.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-navy hover:underline break-all"
+                  >
+                    riponlol222/alphalens-ai
+                  </a>
+                </dd>
+              </div>
             </dl>
           </div>
 

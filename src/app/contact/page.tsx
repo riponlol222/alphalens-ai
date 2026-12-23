@@ -14,6 +14,7 @@ const CHANNELS = [
   { label: "Founder", value: SITE_META.founder, status: "Verified", href: undefined as string | undefined },
   { label: "Business email", value: SITE_META.email, status: "Verified", href: `mailto:${SITE_META.email}` },
   { label: "Domain", value: SITE_META.domain, status: "Verified", href: `https://${SITE_META.domain}` },
+  { label: "GitHub repository", value: "github.com/riponlol222/alphalens-ai", status: "Verified", href: SITE_META.github },
   { label: "Address", value: SITE_META.address, status: "Verified", href: undefined as string | undefined },
   { label: "Entity registration ID", value: "Pending incorporation confirmation", status: "Pending", href: undefined as string | undefined },
   { label: "AWS Activate & cloud review", value: "See /about for draft technical brief", status: "Available", href: "/about" },

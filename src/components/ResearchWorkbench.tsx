@@ -671,8 +671,18 @@ export function ResearchWorkbench() {
                   </div>
                   <div className="p-3.5 border border-border-subtle bg-alabaster/50">
                     <dt className="font-mono text-[11px] uppercase text-ink-muted">Reproduce command</dt>
-                    <dd className="mt-1 font-mono text-[12px] text-navy">
-                      python ml/train_baseline.py
+                    <dd className="mt-1 space-y-1">
+                      <span className="block font-mono text-[12px] text-navy">
+                        python ml/train_baseline.py
+                      </span>
+                      <a
+                        href="https://github.com/riponlol222/alphalens-ai/tree/main/ml"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block font-mono text-[11px] text-ink-secondary editorial-link"
+                      >
+                        View source on GitHub →
+                      </a>
                     </dd>
                   </div>
                   <div className="p-3.5 border border-border-subtle bg-paper">

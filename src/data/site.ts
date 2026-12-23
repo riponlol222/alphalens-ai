@@ -39,6 +39,7 @@ export const SITE_META = {
   address: "Bagbazar, Surpara, Chandannagar, PIN 712136, India",
   lastUpdated: "2026-12-23",
   email: "riponmallick@alphalensai.site",
+  github: "https://github.com/riponlol222/alphalens-ai",
   tagline: "AI-native financial research and quantitative systems infrastructure.",
 };
 
@@ -133,7 +134,7 @@ export const HEADER_NAV_GROUPS: NavGroup[] = [
       {
         label: "Achievements",
         href: "/achievements",
-        description: "Verified startup milestone ledger (5/16 verified).",
+        description: "Verified startup milestone ledger (6/16 verified).",
       },
       {
         label: "Development Blog",
@@ -274,6 +275,7 @@ export const COMPANY_PROFILE: CompanyFact[] = [
   { label: "Business email", value: "riponmallick@alphalensai.site" },
   { label: "Address", value: "Bagbazar, Surpara, Chandannagar, PIN 712136, India", note: "Entity incorporation pending" },
   { label: "Domain", value: "alphalensai.site" },
+  { label: "GitHub", value: "github.com/riponlol222/alphalens-ai" },
   { label: "Industry", value: "Artificial Intelligence & FinTech" },
   { label: "Operating structure", value: "Single startup, six product/research divisions" },
   { label: "Business model", value: "AI/ML Research & SaaS (Subscription + API)" },

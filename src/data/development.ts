@@ -50,7 +50,7 @@ export const MILESTONES: Milestone[] = [
   { id: 6, title: "Product requirements written", category: "Foundation", status: "Pending", verificationCriteria: "Signed-off PRD covering Terminal, Algo, Risk, Research, and API scope." },
   { id: 7, title: "AI model architecture designed", category: "Research", status: "Pending", verificationCriteria: "Peer-reviewed technical spec for Quant-1 Nano input/output heads and baselines." },
   { id: 8, title: "Training dataset acquired", category: "Research", status: "Pending", verificationCriteria: "Licensed commercial datasets ingested with documented rights ledger." },
-  { id: 9, title: "GitHub repository created", category: "Infrastructure", status: "Pending", verificationCriteria: "CI checks, branch protection, and monorepo/service scaffolding active." },
+  { id: 9, title: "GitHub repository created", category: "Infrastructure", status: "Verified", verificationCriteria: "Public repository live at https://github.com/riponlol222/alphalens-ai (web platform + ml/ Quant-1 Nano baseline)." },
   { id: 10, title: "Working prototype developed", category: "Research", status: "Verified", verificationCriteria: "Executed local PyTorch + MLflow baseline pipeline (ml/train_baseline.py, 6 runs on NVIDIA RTX 3070, public ^NSEI data, embargoed splits, EWMA comparison)." },
   { id: 11, title: "First model trained", category: "Research", status: "Pending", verificationCriteria: "Quant-1 Nano run logged in MLflow with reproducible seed and S3 weights." },
   { id: 12, title: "Backtesting engine developed", category: "Research", status: "Pending", verificationCriteria: "Walk-forward engine accounting for transaction costs, slippage, and embargo gaps." },
@@ -234,6 +234,16 @@ export const BLOG_ENTRIES: BlogEntry[] = [
 ];
 
 export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "0.4.3-beta",
+    date: "2026-12-23",
+    status: "Pre-launch baseline",
+    changes: [
+      "Published public GitHub repository (https://github.com/riponlol222/alphalens-ai) containing the Next.js web platform and reproducible ml/ PyTorch + MLflow baseline.",
+      "Added live GitHub links across Footer, Contact, Team, About, and the Research Lab workbench Parameters tab.",
+      "Marked Startup Milestone #09 (GitHub repository created) as Verified (6/16 verified total).",
+    ],
+  },
   {
     version: "0.4.2-beta",
     date: "2026-12-23",

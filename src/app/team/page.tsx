@@ -73,6 +73,21 @@ export default function TeamPage() {
               </div>
               <div>
                 <dt className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-muted">
+                  GitHub
+                </dt>
+                <dd className="mt-0.5">
+                  <a
+                    href={SITE_META.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-navy editorial-link break-all"
+                  >
+                    github.com/riponlol222/alphalens-ai
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-muted">
                   Location
                 </dt>
                 <dd className="mt-0.5 text-ink-secondary">{SITE_META.address}</dd>
@@ -93,8 +108,8 @@ export default function TeamPage() {
             <p className="text-[14px] leading-[1.7] text-ink-secondary">
               This page publishes only confirmed information — no placeholder headshots, invented
               advisor boards, or unverified biographies. Milestones 01 (domain), 02 (brand name),
-              03 (founder details), and 05 (business email) are verified, while corporate
-              registration (04) remains pending in the{" "}
+              03 (founder details), 05 (business email), 09 (GitHub repository), and 10 (working
+              prototype) are verified, while corporate registration (04) remains pending in the{" "}
               <Link href="/achievements" className="editorial-link text-navy">
                 startup milestone ledger
               </Link>
