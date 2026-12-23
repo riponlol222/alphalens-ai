@@ -235,6 +235,14 @@ export const BLOG_ENTRIES: BlogEntry[] = [
 
 export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
   {
+    version: "0.4.5-beta",
+    date: "2026-12-23",
+    status: "Pre-launch baseline",
+    changes: [
+      "Redesigned the footer brand and contact column with balanced spacing, status indicator, icon-linked direct channels (Email, Domain, GitHub), stacked metadata grid, and clean copyright notice.",
+    ],
+  },
+  {
     version: "0.4.4-beta",
     date: "2026-12-23",
     status: "Pre-launch baseline",
