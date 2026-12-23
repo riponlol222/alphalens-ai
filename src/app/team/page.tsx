@@ -36,7 +36,7 @@ export default function TeamPage() {
         eyebrow="Company · Team"
         title="Team & governance"
         lead="AlphaLens AI is a self-funded, pre-launch initiative led by its founder. Additional advisor and contributor profiles will be listed here only upon formal confirmation."
-        status="Pre-launch"
+        status="Early Access"
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Team" }]}
       />
 

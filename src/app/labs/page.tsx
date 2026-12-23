@@ -20,7 +20,7 @@ export default function LabsPage() {
         eyebrow="AI Research · AlphaLens AI Labs"
         title="Custom financial ML research & model training"
         lead="AlphaLens AI Labs owns the complete lifecycle for AlphaLens AI Quant-1: dataset acquisition, temporal validation splits, custom model weights, LoRA/QLoRA adapters, evaluation harnesses, and inference optimization."
-        status="Planning stage"
+        status="Active R&D · 6 local runs"
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "AI Research" }, { label: "AI Labs" }]}
         meta={[
           { label: "Model family", value: "Quant-1 (planned)" },

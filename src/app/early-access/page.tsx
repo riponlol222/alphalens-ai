@@ -15,7 +15,7 @@ export default function EarlyAccessPage() {
         eyebrow="Business · Early Access"
         title="Private beta & research access"
         lead="Selected researchers, independent developers, and cloud reviewers can prepare an early access brief ahead of the targeted April 2027 Private Beta."
-        status="Intake setup pending"
+        status="Direct inquiry"
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Business" }, { label: "Early Access" }]}
       />
 

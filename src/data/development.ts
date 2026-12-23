@@ -235,6 +235,14 @@ export const BLOG_ENTRIES: BlogEntry[] = [
 
 export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
   {
+    version: "0.4.4-beta",
+    date: "2026-12-23",
+    status: "Pre-launch baseline",
+    changes: [
+      "Updated /early-access header badge from 'Intake setup pending' to 'Direct inquiry' reflecting the active local brief builder and direct mailto workflow to riponmallick@alphalensai.site.",
+    ],
+  },
+  {
     version: "0.4.3-beta",
     date: "2026-12-23",
     status: "Pre-launch baseline",

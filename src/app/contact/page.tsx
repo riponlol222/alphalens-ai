@@ -27,7 +27,7 @@ export default function ContactPage() {
         eyebrow="Business · Contact"
         title="Contact & institutional inquiries"
         lead="Reach AlphaLens AI directly via custom-domain email for research collaboration, dataset licensing, or cloud infrastructure review. Formal entity incorporation records remain pending."
-        status="Pre-launch"
+        status="Direct email active"
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Business" }, { label: "Contact" }]}
       />
 
