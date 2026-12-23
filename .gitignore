@@ -1,0 +1,24 @@
+# Dependencies & build output
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files
+.env
+.env*.local
+
+# Local ML runtime artifacts (keep scripts & exported verifiedRuns.json)
+ml/mlflow.db
+ml/mlruns/
+ml/artifacts/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+.vercel
+.env*

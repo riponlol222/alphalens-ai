@@ -1,0 +1,6 @@
+ml/
+node_modules/
+.next/
+.git/
+*.tsbuildinfo
+.env*.local
